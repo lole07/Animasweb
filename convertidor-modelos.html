@@ -1,0 +1,14 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Convertidor de modelos</title>
+<style>body{font:18px/1.6 system-ui,sans-serif;max-width:560px;margin:40px auto;padding:0 20px;background:#07030a;color:#eee}select,input{font:inherit;width:100%;margin:6px 0 18px}a{color:#ffb65c}</style></head><body>
+<h1>Convertidor de modelos</h1>
+<label>1. ¿Qué personaje vas a reemplazar?<select id="n"><option>cura</option><option>silbon</option><option>llorona</option><option value="madre">madremonte</option><option>patasola</option><option value="angel">candilejas</option><option value="heroe">campesino</option></select></label>
+<label>2. Elige tu archivo .glb<input type="file" id="f" accept=".glb"></label>
+<p id="o">3. Aquí aparecerá la descarga.</p>
+<script>
+var f=document.getElementById('f'),n=document.getElementById('n'),o=document.getElementById('o');
+function hacer(){var a=f.files[0];if(!a)return;var r=new FileReader();r.onload=function(){
+var k=n.value,d='data:model/gltf-binary;base64,'+r.result.split(',')[1];
+var l=document.createElement('a');l.href=URL.createObjectURL(new Blob(['(window.MODELOS=window.MODELOS||{}).'+k+'="'+d+'";']));l.download=k+'.js';l.textContent='Descargar '+k+'.js';
+o.textContent='Tu modelo pesa '+(a.size/1048576).toFixed(1)+' MB'+(a.size>5242880?' (muy pesado para la web, redúcelo antes). ':'. ');o.appendChild(l)};r.readAsDataURL(a)}
+f.onchange=n.onchange=hacer;
+</script></body></html>
