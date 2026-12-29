@@ -188,4 +188,6 @@ article .dark .wrap{animation:up .8s .2s both}
 @media(max-width:700px){.hero .kick{display:none}}
 
 .pgb h1{font:900 clamp(2rem,6vw,3.4rem)/1.15 "Cinzel",serif;text-shadow:2px 0 rgba(255,0,80,.55),-2px 0 rgba(55,245,255,.4)}article .dark .wrap{max-width:760px}article .dark .lead{line-height:1.8;margin-bottom:1.1rem;max-width:none}.pg-nav{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:2rem}
-.idioma{border:1px solid var(--line);padding:.2rem .6rem;color:var(--bone);text-decoration:none;white-space:nowrap}
+.idioma{border:1px solid var(--line);padding:.2rem .6rem;color:var(--bone);text-decoration:none;white-space:nowrap}.perfil{display:flex;flex-wrap:wrap;gap:2rem;align-items:center;justify-content:center;padding:3rem 0}.perfil img{width:min(280px,75vw);aspect-ratio:1;object-fit:cover;border-radius:50%;border:3px solid var(--red);box-shadow:0 0 40px rgba(255,0,90,.45)}.perfil div{flex:1 1 300px}
+.redes{display:flex;flex-wrap:wrap;gap:1rem;margin:1.5rem 0}.ig{flex:1 1 240px;padding:1.2rem;text-decoration:none;color:#fff;background:linear-gradient(135deg,#5b2bd6,#d1166f,#f58529);font:1.8rem 'VT323',monospace;transition:transform .2s}.ig:hover{transform:translateY(-4px)}.ig small{display:block;font-size:1.1rem}
+@media(min-width:901px) and (max-width:1400px){#nav .links{gap:0}#nav .links a{font-size:1rem;padding-left:.35rem;padding-right:.35rem;letter-spacing:0}}
